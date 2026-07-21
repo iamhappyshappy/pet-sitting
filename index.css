@@ -1,0 +1,357 @@
+*{
+	padding:0;
+	margin:0;
+	box-sizing:border-box;
+	 font-family: "Montserrat", sans-serif;
+}
+.section-one{
+	background-color:#1493c4;
+}
+
+.digit p{
+	margin:10px 10px;
+}
+.contect{
+	display:flex;
+}
+.contect i{
+	font-size:20px;
+	margin-top:5px;
+}
+.contect p{
+	font-size:13px;
+	margin-top:10px;
+}
+
+.media{
+	padding-top:5px;
+	text-align:end;
+}
+.media a {
+	text-decoration:none;
+	margin-left:20px;
+	font-size:20px;
+}
+/* --section 2--*/
+.logo img{
+	width:100%;
+	height:40px;
+	object-fit:cover;
+}
+.logo h2{
+	font-weight:700;
+}
+a.nav-link{
+	margin-left:10px;
+	font-weight:700;
+	color:black;
+}
+/*--section 3---*/ 
+.section-three{
+	width:100%;
+	height:550px;
+	background-image:url(bg_1.png);
+	background-position:center;
+	background-repeat:no-repeat;
+	background-size:cover;
+	overflow:hidden;
+}
+.sec-three{
+	margin-top:15%; 
+}
+.sec-three h1{
+	 font-weight:800;
+	 font-size:60px;
+}
+.un-btn{
+	margin-top:50px;
+}
+.un-btn a{
+	background-color:#00bd56;
+	text-decoration:none;
+	font-weight:500;
+	color:white;
+	border-radius:5px;
+	padding:10px 20px;
+}
+/*---section 5----*/
+.daycare.active{
+	background-color:#00bd56;
+	color:white;
+	border-radius:5px;
+}
+.daycare{
+	padding:25px;
+	text-align:center;
+	border-radius:5px;
+	margin-bottom:20px;
+}
+.daycare:hover{
+	background-color:#00bd56;
+	color:white;
+}
+.daycare h2{
+	font-size:25px;
+	font-weight:600;
+}
+.daycare p{
+	line-height:30px;
+}
+
+/*---section 6----*/
+.gallery img{
+	border-radius:5px;
+}
+.un-gallery img{
+	height:237px;
+	width:100%;
+	border-radius:5px;
+}
+/*---section 7----*/
+.section-sev{
+	background-color:#f8f9fd;
+}
+.section-sev h1{
+	font-weight:700;
+}
+p.sub-date {
+	color:black;
+	font-weight:500;
+}
+#card-one img{
+	height:235px;
+}
+/*---section 8----*/
+.section-eight{
+	background-color:#00bd56;
+	color:white;
+}
+.customer h1{
+	font-weight:800;
+}
+/*---section 9----*/
+.section-nine{
+	background-color:black;
+	color:white;
+}
+.sub-pet h4{
+	font-weight:700;
+}
+.au-pet h4{
+	font-weight:700;
+}
+.ub-pet h4{
+	font-weight:700;
+}
+.sub-pet a{
+	text-decoration:none;
+	font-size:25px;
+	margin-left:10px;
+	color:#00bd56;
+
+}
+.sub-pet a:hover{
+	color:white;
+}
+.au-pet a{
+	display:block;
+	line-height:40px;
+	color:white;
+	font-size:13px;
+}
+.au-pet a:hover{
+	text-decoration:none;
+}
+.foot a{
+	color:#00bd56;
+}
+.foot a:hover{
+	text-decoration:none;
+}
+
+@media (min-width:320px) and (max-width:767px){
+.digit {
+	justify-content:center;
+}
+.contect{
+	display:block;
+}
+.contect i{
+	font-size:18px;
+	margin-top:7px;
+}
+.contect p{
+	font-size:12px;
+
+}
+.media{
+	text-align:center;
+	padding-bottom:10px;
+}
+.logo img{
+	margin-top:-8px;
+}
+/*section 3*/
+.section-three{
+	width:100%;
+	height:150px;
+	
+}
+.sec-three{
+	margin-top:15%; 
+}
+.sec-three h1{
+	 font-size:13px;
+}
+.un-btn{
+	margin-top:20px;
+}
+.un-btn a{
+	font-size:10px;
+	padding:5px 10px;
+}
+
+/* section 6 */
+.section-six h2{
+	margin-top:-50px;
+	
+}
+#card-one img{
+	height:195px;
+}
+#gall img{
+	width:100%;
+	height:197px;
+}
+/* section-9*/
+.sub-pet{
+	padding:0px 20px;
+}
+.sub-pet h4, .sub-pet p{
+	text-align:center;
+}
+.foot-media{
+	margin-left:30%;
+}
+.au-pet{
+	margin-top:20px;
+	padding:0px 20px;
+}
+.au-pet h4{
+	text-align:center;
+}
+.au-pet a{
+	margin-left:40%;
+	line-height:40px;
+	display:block;
+}
+.sap p, .sap i{
+	margin-left:20%;
+}
+.ub-pet{
+	padding:0px 20px;
+}
+.ub-pet h4{
+	text-align:center;
+	margin-top:20px;
+}
+.ub-pet p{
+	text-align:center;
+}
+span{
+	margin-left:15%;
+}
+.foot{
+	padding:0px 20px;
+}
+}
+
+
+@media (min-width:768px) and (max-width:992px){
+.digit{
+	align-items:center;
+}
+.media{
+	padding-top:8px;
+}
+.media a{
+	font-size:14px;
+}
+a.nav-link{
+	font-size:10px;
+	margin-left:0px;
+	font-weight:700;
+}
+.logo img{
+	width:100%;
+	height:25px;
+	object-fit:cover;
+	margin:0;
+}
+.logo h2{
+	margin:0;
+	font-size:20px;
+	font-weight:700;
+}
+.sec-three h1{
+	font-size:32px;
+}
+.section-three{
+	width:100%;
+	height:400px;
+	object-fit:cover;
+}
+.daycare h2{
+	font-size:22px;
+}
+.daycare p{
+	font-size:12px;
+}
+#gall img{
+	height:144px;
+}
+h1.head{
+	font-size:25px;
+}
+#card-one img{
+	height:142px;
+}
+.card h6{
+	font-size:10px;
+}
+p.sub-date{
+	font-size:10px;
+}
+.sub-pet h4{
+	font-size:14px;
+}
+.sub-pet p{
+	font-size:9px;
+}
+.foot-media a{
+	font-size:15px;
+}
+.au-pet h4{
+	font-size:14px;
+}
+.au-pet a{
+	font-size:9px;
+	line-height:30px;
+}
+
+.ub-pet h4{
+	font-size:14px;
+}
+.ub-pet p{
+	font-size:9px;
+}
+span{
+	font-size:9px;
+}
+.foot{
+	padding:0px 20px;
+}
+.foot p{
+	font-size:12px;
+}
+}
